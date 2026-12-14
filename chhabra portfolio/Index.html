@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nakul Chhabra — UI/UX & Graphic Designer</title>
+  <!-- Google Fonts: Plus Jakarta Sans, Lora & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['"Lora"', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#0083E8',
+              dark: '#006BBF',
+              light: '#EBF5FF',
+              soft: '#F2F8FE',
+            },
+          },
+          boxShadow: {
+            'brand-sm': '0 10px 25px -5px rgba(0, 131, 232, 0.25)',
+            'editorial': '0 22px 48px -14px rgba(15, 23, 42, 0.14)',
+            'card-soft': '0 10px 30px -10px rgba(15, 23, 42, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-[#0083E8] selection:text-white overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY MINIMALIST NAVBAR                                           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Monogram + Live Availability Pill -->
+      <div class="flex items-center gap-4">
+        <a href="#" class="font-display font-extrabold text-2xl tracking-tight text-slate-900">
+          NC<span class="text-[#0083E8]">.</span>
+        </a>
+        <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2F8FE] border border-[#0083E8]/15 text-xs font-semibold text-slate-700">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+          </span>
+          <span>Available for projects</span>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#about" class="hover:text-[#0083E8] transition-colors">About</a>
+        <a href="#skills" class="hover:text-[#0083E8] transition-colors">Skills</a>
+        <a href="#services" class="hover:text-[#0083E8] transition-colors">Services</a>
+        <a href="#work" class="hover:text-[#0083E8] transition-colors">Works</a>
+        <a href="#contact" class="hover:text-[#0083E8] transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0083E8] hover:bg-[#006BBF] text-white text-xs sm:text-sm font-semibold shadow-brand-sm transition-all">
+          <span>Hire Me</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-[#0083E8] hover:border-[#0083E8]">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-5 space-y-3">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2F8FE] text-xs font-semibold text-slate-700 mb-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+        <span>Available for projects</span>
+      </div>
+      <nav class="flex flex-col space-y-2.5 text-sm font-semibold text-slate-700">
+        <a href="#about" class="py-1.5 hover:text-[#0083E8]">About</a>
+        <a href="#skills" class="py-1.5 hover:text-[#0083E8]">Skills</a>
+        <a href="#services" class="py-1.5 hover:text-[#0083E8]">Services</a>
+        <a href="#work" class="py-1.5 hover:text-[#0083E8]">Works</a>
+        <a href="#contact" class="py-1.5 hover:text-[#0083E8]">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- 2. SECTION 1: HERO SECTION                                            -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative bg-white py-16 sm:py-20 lg:py-28 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-14 items-center">
+          
+          <!-- Left Column: Intro Copy, CTAs & Discipline Strip (md:col-span-7) -->
+          <div class="md:col-span-7">
+            <!-- Small Heading -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F2F8FE] border border-[#0083E8]/15 mb-5">
+              <span class="w-2 h-2 rounded-full bg-[#0083E8]"></span>
+              <span class="font-display font-bold text-xs sm:text-[13px] tracking-wide uppercase text-[#0083E8]">
+                UI/UX &amp; Graphic Designer
+              </span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.08] tracking-tight text-slate-900">
+              Hi, I’m <span class="text-[#0083E8]">Nakul Chhabra.</span>
+            </h1>
+
+            <!-- Introduction Paragraph -->
+            <p class="mt-6 text-base sm:text-[17px] text-slate-600 leading-relaxed max-w-2xl">
+              I’m a multidisciplinary designer passionate about creating meaningful digital experiences and visually engaging designs. I combine user-centered thinking with creative visual design to solve problems and bring ideas to life.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="mt-8 sm:mt-10 flex flex-wrap items-center gap-4">
+              <a href="#work" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#0083E8] hover:bg-[#006BBF] text-white font-display font-semibold text-sm sm:text-[15px] shadow-brand-sm transition-all">
+                <span>Explore My Work</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                id="downloadCvBtn"
+                href="Resume.pdf"
+                download="Resume.pdf"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white hover:bg-[#F2F8FE] text-slate-800 hover:text-[#0083E8] border border-slate-200 hover:border-[#0083E8]/40 font-display font-semibold text-sm sm:text-[15px] transition-all cursor-pointer"
+              >
+                <i data-lucide="download" class="w-4 h-4 text-[#0083E8]"></i>
+                <span>Download CV</span>
+              </a>
+            </div>
+
+            <!-- Discipline Strip -->
+            <div class="mt-10 pt-7 border-t border-slate-100 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs sm:text-[13px] font-semibold text-slate-500">
+              <span class="inline-flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#0083E8]"></span>
+                Web Design
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#0083E8]"></span>
+                Design Systems
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#0083E8]"></span>
+                Poster Design
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Architectural Portrait Showcase (md:col-span-5) -->
+          <div class="md:col-span-5 flex justify-center md:justify-end">
+            <div class="relative w-full max-w-[390px]">
+              <!-- Offset Architectural Blue Frame Backdrop -->
+              <div aria-hidden="true" class="absolute -bottom-4 -right-4 w-full h-full rounded-[32px] bg-[#EBF5FF] border border-[#0083E8]/20"></div>
+              <div aria-hidden="true" class="absolute -top-4 -left-4 w-24 h-24 rounded-full bg-[#0083E8]/10 blur-xl"></div>
+
+              <!-- Main Portrait Container -->
+              <div class="group relative rounded-[28px] overflow-hidden bg-slate-100 border border-slate-200/80 shadow-editorial aspect-[4/4.7]">
+                <img
+                  id="portraitPreview"
+                  src="Chhabra.jpeg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x940/EBF5FF/0083E8?text=Nakul+Chhabra';"
+                  alt="Nakul Chhabra — UI/UX & Graphic Designer"
+                  class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                />
+
+                <!-- Subtle Bottom Gradient Overlay -->
+                <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950/60 via-slate-950/20 to-transparent pointer-events-none"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. SECTION 2: ABOUT ME (#about)                                       -->
+    <!-- ===================================================================== -->
+    <section id="about" class="relative bg-white py-20 lg:py-28 border-t border-slate-100 overflow-hidden">
+      <!-- Top-Right Soft Pale-Blue Ring -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 sm:w-96 sm:h-96 rounded-full border-[36px] border-[#EBF5FF]"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Left Editorial Stack (lg:col-span-7) -->
+          <div class="lg:col-span-7">
+            <!-- Horizontal #0083E8 Line + 'A Little' -->
+            <div class="flex items-center gap-3.5 mb-2">
+              <span class="w-10 h-[2.5px] rounded-full bg-[#0083E8]"></span>
+              <span class="font-display font-semibold text-lg sm:text-xl text-slate-800">
+                A Little
+              </span>
+            </div>
+
+            <!-- Bold Two-Tone Heading -->
+            <h2 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-[4.1rem] leading-[1.02] tracking-tight text-slate-900">
+              About <span class="text-[#0083E8]">Me</span>
+            </h2>
+
+            <!-- Exact Two Bio Paragraphs -->
+            <div class="mt-6 space-y-4 text-sm sm:text-[15.5px] text-slate-600 leading-relaxed max-w-xl">
+              <p>
+                I’m a UI/UX and Graphic Designer who enjoys transforming ideas into meaningful visual experiences. From designing intuitive digital interfaces to creating engaging graphics and brand identities, I love exploring different aspects of design.
+              </p>
+              <p>
+                I’m always curious about learning new tools, experimenting with creative concepts, and finding better ways to communicate through design.
+              </p>
+            </div>
+
+            <!-- 3-Column Vertical-Divider Statistics -->
+            <div class="mt-9 grid grid-cols-3 max-w-lg">
+              <div class="pr-4 sm:pr-6">
+                <p class="font-display font-extrabold text-3xl sm:text-4xl text-[#0083E8] tracking-tight">05+</p>
+                <p class="mt-1 text-xs sm:text-[13px] font-medium text-slate-600 leading-snug">Design Projects</p>
+              </div>
+              <div class="px-4 sm:px-6 border-l border-slate-200">
+                <p class="font-display font-extrabold text-3xl sm:text-4xl text-[#0083E8] tracking-tight">03+</p>
+                <p class="mt-1 text-xs sm:text-[13px] font-medium text-slate-600 leading-snug">Internship Experiences</p>
+              </div>
+              <div class="pl-4 sm:pl-6 border-l border-slate-200">
+                <p class="font-display font-extrabold text-3xl sm:text-4xl text-[#0083E8] tracking-tight">02</p>
+                <p class="mt-1 text-xs sm:text-[13px] font-medium text-slate-600 leading-snug">Design Specializations</p>
+              </div>
+            </div>
+
+            <!-- Light-Blue Pill Bar -->
+            <div class="mt-9 inline-flex flex-wrap items-center gap-3 px-3 py-2 rounded-full bg-[#F8FAFC] border border-slate-100">
+              <span class="px-3.5 py-1 rounded-full bg-[#E6F3FD] text-[#0083E8] font-display font-bold text-xs">
+                Discipline
+              </span>
+              <span class="pr-2 text-xs sm:text-[13px] font-medium text-slate-700">
+                UI/UX Design <span class="text-slate-300 mx-1.5">|</span> Graphic Design
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: 3D Design Desk Illustration (lg:col-span-5) -->
+          <div class="lg:col-span-5 relative flex items-center justify-center lg:justify-end">
+            <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full border-[34px] border-[#EBF5FF]/90"></div>
+
+            <!-- 4x4 Blue Dot Matrix Top-Right -->
+            <div aria-hidden="true" class="pointer-events-none absolute top-4 right-2 z-20 grid grid-cols-4 gap-2.5">
+              <span class="w-2 h-2 rounded-full bg-[#3B82F6]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#60A5FA]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#93C5FD]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#BFDBFE]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#3B82F6]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#60A5FA]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#93C5FD]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#BFDBFE]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#3B82F6]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#60A5FA]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#93C5FD]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#BFDBFE]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#3B82F6]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#60A5FA]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#93C5FD]"></span>
+              <span class="w-2 h-2 rounded-full bg-[#BFDBFE]"></span>
+            </div>
+
+            <div class="relative w-full max-w-[460px]">
+              <svg viewBox="0 0 520 420" class="w-full h-auto drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="aboutCircleGrad" x1="140" y1="70" x2="430" y2="360" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#D6E6FF"/>
+                    <stop offset="100%" stop-color="#93B8FA"/>
+                  </linearGradient>
+                  <linearGradient id="deskSurfaceGrad" x1="110" y1="320" x2="490" y2="410" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F8FAFC"/>
+                    <stop offset="100%" stop-color="#E2E8F0"/>
+                  </linearGradient>
+                  <linearGradient id="tabletGrad" x1="295" y1="265" x2="440" y2="365" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#334155"/>
+                    <stop offset="100%" stop-color="#0F172A"/>
+                  </linearGradient>
+                </defs>
+
+                <circle cx="290" cy="215" r="158" fill="url(#aboutCircleGrad)"/>
+                <path d="M108 164L112 175L123 179L112 183L108 194L104 183L93 179L104 175L108 164Z" fill="#6096F8"/>
+
+                <g transform="rotate(-8 175 232)">
+                  <rect x="136" y="206" width="80" height="52" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+                  <text x="176" y="240" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24" fill="#1E293B">Aa</text>
+                </g>
+
+                <g transform="rotate(8 320 205)">
+                  <rect x="232" y="132" width="176" height="134" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+                  <circle cx="250" cy="148" r="3.5" fill="#475569"/>
+                  <circle cx="261" cy="148" r="3.5" fill="#475569"/>
+                  <circle cx="272" cy="148" r="3.5" fill="#475569"/>
+                  <rect x="246" y="164" width="76" height="62" rx="8" fill="#DCE6F7"/>
+                  <path d="M252 216L272 192L286 207L298 195L316 216H252Z" fill="#94A8D0"/>
+                  <rect x="334" y="168" width="56" height="6" rx="3" fill="#CBD5E1"/>
+                  <rect x="334" y="182" width="48" height="6" rx="3" fill="#CBD5E1"/>
+                  <rect x="334" y="196" width="52" height="6" rx="3" fill="#CBD5E1"/>
+                  <rect x="246" y="236" width="76" height="5" rx="2.5" fill="#CBD5E1"/>
+                  <rect x="246" y="247" width="60" height="5" rx="2.5" fill="#CBD5E1"/>
+                  <circle cx="339" cy="222" r="4" fill="#94A8D0"/>
+                  <circle cx="352" cy="222" r="4" fill="#94A8D0"/>
+                  <circle cx="365" cy="222" r="4" fill="#94A8D0"/>
+                  <rect x="334" y="236" width="56" height="5" rx="2.5" fill="#CBD5E1"/>
+                  <rect x="334" y="247" width="46" height="5" rx="2.5" fill="#CBD5E1"/>
+                </g>
+
+                <g transform="rotate(10 385 110)">
+                  <path d="M332 104C355 86 415 86 438 104" stroke="#1E293B" stroke-width="2.5" fill="none"/>
+                  <line x1="332" y1="104" x2="438" y2="104" stroke="#1E293B" stroke-width="1.5"/>
+                  <rect x="328" y="100" width="8" height="8" fill="#1E293B"/>
+                  <rect x="434" y="100" width="8" height="8" fill="#1E293B"/>
+                  <rect x="380" y="86" width="10" height="10" fill="#1E293B"/>
+                  <path d="M385 96L396 124L390 136H380L374 124L385 96Z" fill="#334155"/>
+                  <circle cx="385" cy="117" r="2.5" fill="#F8FAFC"/>
+                  <rect x="378" y="136" width="14" height="6" rx="1.5" fill="#1E293B"/>
+                </g>
+
+                <path d="M92 365C92 344 135 332 220 332H510V405H92V365Z" fill="url(#deskSurfaceGrad)"/>
+
+                <g>
+                  <rect x="148" y="328" width="136" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+                  <text x="206" y="343" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="10.5" fill="#334155">Graphic Design</text>
+                  <rect x="162" y="306" width="134" height="22" rx="4" fill="#1E293B"/>
+                  <text x="220" y="321" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="10.5" fill="#F8FAFC">UI/UX Design</text>
+                </g>
+
+                <path d="M294 274L432 260L416 346L278 352L294 274Z" fill="url(#tabletGrad)" stroke="#475569" stroke-width="1.5"/>
+
+                <g>
+                  <polygon points="444,242 448,224 452,242" fill="#CBD5E1"/>
+                  <rect x="444" y="242" width="8" height="44" fill="#1E293B"/>
+                  <polygon points="457,238 460,221 463,238" fill="#94A8D0"/>
+                  <rect x="457" y="238" width="6" height="48" fill="#334155"/>
+                  <polygon points="476,242 481,225 483,243" fill="#94A8D0"/>
+                  <rect x="475" y="242" width="8" height="44" transform="rotate(10 475 242)" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+                  <rect x="438" y="278" width="48" height="68" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. SECTION 3: TOOLS & EXPERTISE (#skills)                             -->
+    <!-- ===================================================================== -->
+    <section id="skills" class="relative bg-white py-20 lg:py-28 border-t border-slate-100 overflow-hidden">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-28 -left-28 w-72 h-72 sm:w-80 sm:h-80 rounded-full border-[32px] border-[#EBF5FF]"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-28 -right-28 w-72 h-72 sm:w-80 sm:h-80 rounded-full border-[32px] border-[#EBF5FF]"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left Column: Editorial Heading + Vector SVG (md:col-span-4) -->
+          <div class="md:col-span-4">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-9 h-[2.5px] rounded-full bg-[#0083E8]"></span>
+              <span class="font-display font-bold text-xs tracking-[0.14em] uppercase text-slate-800">
+                TOOLS &amp; EXPERTISE
+              </span>
+            </div>
+
+            <h2 class="font-display font-extrabold text-4xl sm:text-[2.85rem] leading-[1.06] tracking-tight text-slate-900">
+              Tools &amp;<br />
+              <span class="text-[#0083E8]">Expertise</span>
+            </h2>
+
+            <p class="mt-4 text-sm sm:text-[15px] text-slate-600 leading-relaxed max-w-xs">
+              A blend of creative and technical skills to design, create and innovate.
+            </p>
+
+            <div class="mt-8 max-w-[290px]">
+              <svg viewBox="0 0 320 230" class="w-full h-auto drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bgBlobGrad" x1="50" y1="25" x2="270" y2="205" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#EBF5FF"/>
+                    <stop offset="100%" stop-color="#DCEBFA"/>
+                  </linearGradient>
+                  <linearGradient id="cardHeaderGrad" x1="125" y1="52" x2="275" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#1E96FC"/>
+                    <stop offset="100%" stop-color="#0076D6"/>
+                  </linearGradient>
+                  <linearGradient id="cursorGrad" x1="215" y1="135" x2="265" y2="205" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#269BFF"/>
+                    <stop offset="100%" stop-color="#0074D1"/>
+                  </linearGradient>
+                </defs>
+
+                <path d="M56 72C72 32 132 22 184 34C236 46 274 88 262 142C250 196 190 214 130 206C70 198 40 112 56 72Z" fill="url(#bgBlobGrad)"/>
+
+                <g transform="translate(-14, 2)">
+                  <line x1="242" y1="36" x2="246" y2="22" stroke="#0083E8" stroke-width="3.5" stroke-linecap="round"/>
+                  <line x1="256" y1="43" x2="268" y2="33" stroke="#0083E8" stroke-width="3.5" stroke-linecap="round"/>
+                  <line x1="262" y1="57" x2="276" y2="54" stroke="#0083E8" stroke-width="3.5" stroke-linecap="round"/>
+
+                  <g transform="rotate(4 200 120)">
+                    <rect x="126" y="64" width="144" height="114" rx="16" fill="#FFFFFF" stroke="#DCEBFA" stroke-width="2"/>
+                    <path d="M126 80C126 71.1634 133.163 64 142 64H254C262.837 64 270 71.1634 270 80V88H126V80Z" fill="url(#cardHeaderGrad)"/>
+                    <circle cx="141" cy="76" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+                    <circle cx="151" cy="76" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+                    <circle cx="161" cy="76" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+                    <rect x="138" y="99" width="58" height="58" rx="10" fill="#EBF5FF"/>
+                    <circle cx="153" cy="114" r="5" fill="#60B2FA"/>
+                    <path d="M142 147L158 128L170 141L178 133L192 147H142Z" fill="#0083E8"/>
+                    <rect x="206" y="103" width="50" height="8" rx="4" fill="#93C5FD"/>
+                    <rect x="206" y="119" width="42" height="8" rx="4" fill="#BFDBFE"/>
+                    <rect x="206" y="135" width="48" height="8" rx="4" fill="#DBEAFE"/>
+                  </g>
+
+                  <g transform="rotate(14 114 118)">
+                    <rect x="105" y="42" width="16" height="128" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+                    <path d="M107 166H119L113 186L107 166Z" fill="#0083E8"/>
+                    <rect x="105" y="56" width="16" height="5" fill="#EBF5FF"/>
+                  </g>
+
+                  <path d="M214 134L266 158L244 168L234 190L214 134Z" fill="url(#cursorGrad)" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Column: Elevated White Tool Cards Grid (md:col-span-8) -->
+          <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5 lg:gap-6">
+            
+            <!-- Tool 1: Figma (95%) -->
+            <div class="rounded-2xl bg-white p-5 sm:p-6 border border-slate-100 shadow-card-soft hover:border-[#0083E8]/30 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-[#EBF5FF] flex items-center justify-center shrink-0">
+                  <svg viewBox="0 0 38 57" class="w-5 h-7" fill="none">
+                    <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE"/>
+                    <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83"/>
+                    <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262"/>
+                    <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E"/>
+                    <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Figma</h3>
+                  <p class="text-xs font-medium text-slate-500 mt-0.5">UI/UX Design</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center gap-3">
+                <div class="flex-1 h-2 rounded-full bg-[#EBF5FF] overflow-hidden">
+                  <div class="h-full rounded-full bg-[#0083E8]" style="width: 95%;"></div>
+                </div>
+                <span class="font-display font-bold text-xs text-[#0083E8] tabular-nums">95%</span>
+              </div>
+            </div>
+
+            <!-- Tool 2: Adobe Photoshop (90%) -->
+            <div class="rounded-2xl bg-white p-5 sm:p-6 border border-slate-100 shadow-card-soft hover:border-[#0083E8]/30 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-[#001E36] flex items-center justify-center shrink-0">
+                  <span class="font-display font-extrabold text-lg text-[#31A8FF] tracking-tight">Ps</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Adobe Photoshop</h3>
+                  <p class="text-xs font-medium text-slate-500 mt-0.5">Image Editing &amp; Compositing</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center gap-3">
+                <div class="flex-1 h-2 rounded-full bg-[#EBF5FF] overflow-hidden">
+                  <div class="h-full rounded-full bg-[#0083E8]" style="width: 90%;"></div>
+                </div>
+                <span class="font-display font-bold text-xs text-[#0083E8] tabular-nums">90%</span>
+              </div>
+            </div>
+
+            <!-- Tool 3: Adobe Illustrator (85%) -->
+            <div class="rounded-2xl bg-white p-5 sm:p-6 border border-slate-100 shadow-card-soft hover:border-[#0083E8]/30 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-[#330000] flex items-center justify-center shrink-0">
+                  <span class="font-display font-extrabold text-lg text-[#FF9A00] tracking-tight">Ai</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Adobe Illustrator</h3>
+                  <p class="text-xs font-medium text-slate-500 mt-0.5">Graphic Design &amp; Branding</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center gap-3">
+                <div class="flex-1 h-2 rounded-full bg-[#EBF5FF] overflow-hidden">
+                  <div class="h-full rounded-full bg-[#0083E8]" style="width: 85%;"></div>
+                </div>
+                <span class="font-display font-bold text-xs text-[#0083E8] tabular-nums">85%</span>
+              </div>
+            </div>
+
+            <!-- Tool 4: Adobe After Effects (40%) -->
+            <div class="rounded-2xl bg-white p-5 sm:p-6 border border-slate-100 shadow-card-soft hover:border-[#0083E8]/30 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-[#00005B] flex items-center justify-center shrink-0">
+                  <span class="font-display font-extrabold text-lg text-[#9999FF] tracking-tight">Ae</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900">Adobe After Effects</h3>
+                  <p class="text-xs font-medium text-slate-500 mt-0.5">Motion Graphics &amp; Visual Effects</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center gap-3">
+                <div class="flex-1 h-2 rounded-full bg-[#EBF5FF] overflow-hidden">
+                  <div class="h-full rounded-full bg-[#0083E8]" style="width: 40%;"></div>
+                </div>
+                <span class="font-display font-bold text-xs text-[#0083E8] tabular-nums">40%</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. SECTION 4: WHAT I DO / HOW CAN I HELP? (#services)                 -->
+    <!-- ===================================================================== -->
+    <section id="services" class="relative bg-white py-20 lg:py-28 border-t border-slate-100 overflow-hidden">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-28 -right-28 w-72 h-72 sm:w-80 sm:h-80 rounded-full border-[32px] border-[#EBF5FF]"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2.5 mb-2.5">
+            <span class="w-1 h-4 rounded-full bg-[#0083E8]"></span>
+          </div>
+          <h2 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.45rem] leading-[1.06] tracking-tight text-[#111827]">
+            How Can I <span class="italic font-extrabold text-[#0083E8]">Help?</span>
+          </h2>
+          <p class="mt-3.5 text-sm sm:text-[15.5px] text-slate-600 leading-relaxed">
+            From first idea to final experience, I bring clarity and creativity to every detail.
+          </p>
+        </div>
+
+        <div class="relative mt-14 lg:mt-16">
+          <svg aria-hidden="true" viewBox="0 0 1160 440" preserveAspectRatio="none" class="hidden lg:block absolute inset-0 w-full h-full pointer-events-none" fill="none">
+            <path d="M 418 106 C 468 106, 472 156, 504 176" stroke="#0083E8" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="418" cy="106" r="3" fill="#0083E8"/>
+            <path d="M 742 106 C 692 106, 688 156, 656 176" stroke="#0083E8" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="742" cy="106" r="3.5" fill="#0083E8"/>
+            <path d="M 418 334 C 468 334, 472 284, 504 264" stroke="#0083E8" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="418" cy="334" r="3.5" fill="#0083E8"/>
+            <path d="M 742 334 C 692 334, 688 284, 656 264" stroke="#0083E8" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="742" cy="334" r="3" fill="#0083E8"/>
+          </svg>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
+            
+            <!-- Left Column Services: 01 & 02 -->
+            <div class="lg:col-span-4 space-y-8 lg:space-y-20">
+              <div class="rounded-tl-[56px] rounded-br-[56px] rounded-tr-2xl rounded-bl-2xl bg-[#F0F7FF] px-6 py-7 sm:px-7 sm:py-8 flex items-center gap-4 sm:gap-5">
+                <span class="font-display font-extrabold text-2xl sm:text-[1.85rem] text-[#0083E8] leading-none shrink-0">01</span>
+                <div class="pl-4 sm:pl-5 border-l border-slate-300/80 flex items-center gap-4">
+                  <div class="shrink-0">
+                    <svg viewBox="0 0 48 44" class="w-11 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="4" y="4" width="40" height="27" rx="3.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+                      <line x1="4" y1="25" x2="44" y2="25" stroke="#1E293B" stroke-width="1.75"/>
+                      <rect x="8.5" y="8.5" width="16" height="13" rx="1.5" stroke="#0083E8" stroke-width="1.6"/>
+                      <line x1="8.5" y1="8.5" x2="24.5" y2="21.5" stroke="#0083E8" stroke-width="1.4"/>
+                      <line x1="24.5" y1="8.5" x2="8.5" y2="21.5" stroke="#0083E8" stroke-width="1.4"/>
+                      <line x1="28" y1="10" x2="39" y2="10" stroke="#0083E8" stroke-width="1.8" stroke-linecap="round"/>
+                      <line x1="28" y1="14" x2="39" y2="14" stroke="#0083E8" stroke-width="1.8" stroke-linecap="round"/>
+                      <line x1="28" y1="18" x2="36" y2="18" stroke="#0083E8" stroke-width="1.8" stroke-linecap="round"/>
+                      <line x1="28" y1="21.5" x2="39" y2="21.5" stroke="#0083E8" stroke-width="1.8" stroke-linecap="round"/>
+                      <path d="M20 31L18.5 38H29.5L28 31" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                      <line x1="15" y1="38.5" x2="33" y2="38.5" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-[15px] tracking-wide uppercase text-[#111827]">UI/UX DESIGN</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-1">Research, wireframes and intuitive digital experiences.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-4 sm:px-6 py-2 flex items-center gap-4 sm:gap-5">
+                <span class="font-display font-extrabold text-2xl sm:text-[1.85rem] text-[#0083E8] leading-none shrink-0">02</span>
+                <div class="pl-4 sm:pl-5 border-l border-slate-200 flex items-center gap-4">
+                  <div class="shrink-0">
+                    <svg viewBox="0 0 48 44" class="w-11 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M24 6L41 14.5L24 23L7 14.5L24 6Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M7 22L24 30.5L41 22" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M7 29.5L24 38L41 29.5" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-[15px] tracking-wide uppercase text-[#111827] leading-snug">BRANDING &amp;<br class="hidden sm:inline" /> IDENTITY</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-1">Logos, typography and memorable visual systems.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center Column: Circular Hub -->
+            <div class="lg:col-span-4 flex justify-center py-4 lg:py-0">
+              <div class="relative w-60 h-60 sm:w-[264px] sm:h-[264px] flex items-center justify-center">
+                <svg viewBox="0 0 260 260" class="absolute inset-0 w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="130" cy="130" r="114" stroke="#DCEBFA" stroke-width="1.6"/>
+                  <path d="M 130 16 A 114 114 0 0 1 236 88" stroke="#0083E8" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M 244 130 A 114 114 0 0 1 144 243" stroke="#0083E8" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M 116 243 A 114 114 0 0 1 16 130" stroke="#0083E8" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M 22 92 A 114 114 0 0 1 108 18" stroke="#0083E8" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="50" cy="49" r="5" fill="#0083E8"/>
+                  <circle cx="210" cy="49" r="5" fill="#0083E8"/>
+                  <circle cx="50" cy="211" r="5" fill="#0083E8"/>
+                  <circle cx="210" cy="211" r="5" fill="#0083E8"/>
+                </svg>
+
+                <div class="w-48 h-48 sm:w-[212px] sm:h-[212px] rounded-full bg-[#EFF7FF] flex flex-col items-center justify-center text-center p-6">
+                  <svg viewBox="0 0 72 64" class="w-14 h-12 mb-3" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 40C12 22 23 13 36 13C49 13 60 22 60 40" stroke="#0083E8" stroke-width="2.2" stroke-linecap="round"/>
+                    <line x1="17" y1="13" x2="55" y2="13" stroke="#0083E8" stroke-width="2"/>
+                    <rect x="13" y="9.5" width="7" height="7" rx="1" fill="#EFF7FF" stroke="#0083E8" stroke-width="2"/>
+                    <rect x="32.5" y="9.5" width="7" height="7" rx="1" fill="#EFF7FF" stroke="#0083E8" stroke-width="2"/>
+                    <rect x="52" y="9.5" width="7" height="7" rx="1" fill="#EFF7FF" stroke="#0083E8" stroke-width="2"/>
+                    <circle cx="12" cy="40" r="3.2" fill="#EFF7FF" stroke="#0083E8" stroke-width="2"/>
+                    <circle cx="60" cy="40" r="3.2" fill="#EFF7FF" stroke="#0083E8" stroke-width="2"/>
+                    <path d="M36 22L47 42L42 53H30L25 42L36 22Z" fill="#FFFFFF" stroke="#0083E8" stroke-width="2.2" stroke-linejoin="round"/>
+                    <line x1="36" y1="22" x2="36" y2="38" stroke="#0083E8" stroke-width="2"/>
+                    <circle cx="36" cy="40.5" r="2.5" fill="#0083E8"/>
+                    <rect x="29" y="53" width="14" height="5.5" rx="1.5" fill="#FFFFFF" stroke="#0083E8" stroke-width="2"/>
+                  </svg>
+                  <p class="font-display font-extrabold text-base sm:text-[17px] tracking-wide uppercase text-[#111827] leading-tight">
+                    DESIGN<br />SOLUTIONS
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column Services: 03 & 04 -->
+            <div class="lg:col-span-4 space-y-8 lg:space-y-20">
+              <div class="px-4 sm:px-6 py-2 flex items-center gap-4 sm:gap-5">
+                <span class="font-display font-extrabold text-2xl sm:text-[1.85rem] text-[#0083E8] leading-none shrink-0">03</span>
+                <div class="pl-4 sm:pl-5 border-l border-slate-200 flex items-center gap-4">
+                  <div class="shrink-0">
+                    <svg viewBox="0 0 48 44" class="w-11 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="7" width="38" height="30" rx="3.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+                      <circle cx="15" cy="16" r="3" stroke="#1E293B" stroke-width="1.9"/>
+                      <path d="M7 33L18 22L26 30L32 24L41 33" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-[15px] tracking-wide uppercase text-[#111827]">GRAPHIC DESIGN</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-1">Posters, campaigns and engaging visual content.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-tl-[56px] rounded-br-[56px] rounded-tr-2xl rounded-bl-2xl bg-[#F0F7FF] px-6 py-7 sm:px-7 sm:py-8 flex items-center gap-4 sm:gap-5">
+                <span class="font-display font-extrabold text-2xl sm:text-[1.85rem] text-[#0083E8] leading-none shrink-0">04</span>
+                <div class="pl-4 sm:pl-5 border-l border-slate-300/80 flex items-center gap-4">
+                  <div class="shrink-0">
+                    <svg viewBox="0 0 48 44" class="w-11 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="6" width="36" height="28" rx="3.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+                      <line x1="5" y1="13.5" x2="41" y2="13.5" stroke="#1E293B" stroke-width="1.8"/>
+                      <circle cx="10" cy="9.8" r="1.1" fill="#1E293B"/>
+                      <circle cx="13.8" cy="9.8" r="1.1" fill="#1E293B"/>
+                      <circle cx="17.6" cy="9.8" r="1.1" fill="#1E293B"/>
+                      <path d="M27 22L42 28.5L35.5 31.2L32.8 37.8L27 22Z" fill="#FFFFFF" stroke="#0083E8" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-[15px] tracking-wide uppercase text-[#111827]">WEB DESIGN</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-1">Responsive websites and purposeful landing pages.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="mt-10 sm:mt-12 flex justify-center lg:justify-end">
+          <a href="#contact" class="group inline-flex items-center gap-2 pb-1.5 border-b-[1.5px] border-[#0083E8] text-xs sm:text-[13px] font-display font-bold uppercase tracking-[0.06em] text-[#0083E8] hover:text-[#006BBF] hover:border-[#006BBF] transition-colors">
+            <span>LET’S WORK TOGETHER</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. SECTION 5: LATEST WORKS (#work)                                    -->
+    <!-- ===================================================================== -->
+    <!-- ===================================================================== -->
+    <!-- 6. SECTION 5: LATEST WORKS (#work)                                    -->
+    <!-- ===================================================================== -->
+    <section id="work" class="bg-white py-20 lg:py-28 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        
+        <div class="flex items-baseline justify-between gap-4 pb-5 border-b-[1.5px] border-[#0F172A]">
+          <h2 class="font-display font-extrabold text-[2.5rem] sm:text-5xl lg:text-[3.25rem] leading-none tracking-tight text-slate-900">
+            Latest Works
+          </h2>
+          <span class="font-mono font-bold text-xl sm:text-2xl text-[#0083E8] tabular-nums tracking-tight">
+            ( 09 )
+          </span>
+        </div>
+
+        <div class="mt-10 lg:mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
+          
+          <!-- 01: Canteen App -->
+          <a
+            href="https://www.behance.net/gallery/253327863/Smart-Canteen-App-UX-Case-Study"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="canteen"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#FBF6F0] border border-slate-200/70 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-canteen"
+                src="Canteen App.png"
+                alt="Smart Canteen App — UX Case Study"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Smart Canteen App</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Mobile App UX Case Study</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 02: Modern Business Website Design -->
+          <a
+            href="https://www.behance.net/gallery/252820383/Modern-Business-Website-Design-Landing-Page-UI"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="agencyweb"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-slate-50 border border-slate-200/80 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-agencyweb"
+                src="Website UI.png"
+                alt="We Build Ideas into Reality — Modern Business Website Landing Page UI"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">We Build Ideas into Reality</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Modern Business Landing Page UI</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 03: Planora Event Booking & Artist Collaboration Platform -->
+          <a
+            href="https://www.behance.net/gallery/249487075/Planora-Event-Booking-Artist-Collaboration-Platform"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="planora"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#120D1A] border border-slate-800 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-planora"
+                src="Planora.png"
+                alt="Planora — Event Booking & Artist Collaboration Platform"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Planora Event App</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Event Booking &amp; Artist Platform</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 04: WAMA — Smart Waste Management System -->
+          <a
+            href="https://www.behance.net/gallery/249446365/WAMA-Smart-Waste-Management-System"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="wama"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#DCFCE7] border border-emerald-200/70 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-wama"
+                src="WAMA.png"
+                alt="WAMA — Smart Waste Management System"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">WAMA — Smart Waste Management</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">UI/UX &amp; Branding</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 05: Invisible to Iconic — Book Cover Design -->
+          <a
+            href="https://www.behance.net/gallery/247214143/Invisible-to-Iconic-Book-Cover-Design"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="bookcover"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#D6C7B2] border border-stone-300/80 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-bookcover"
+                src="Book Cover Page.png"
+                alt="Invisible to Iconic — Book Cover Design"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Invisible to Iconic</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Book Cover Design</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 06: Advicore — The Consultant App -->
+          <a
+            href="https://www.behance.net/gallery/246107265/Advicore-The-Consultant-App"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="advicore"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#EFF6FF] border border-slate-200/80 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-advicore"
+                src="Advicore.jpg"
+                alt="Advicore — The Consultant App"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Advicore — The Consultant App</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Mobile App UI/UX</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 07: Formula 1 RedBull Poster -->
+          <a
+            href="https://www.behance.net/gallery/245836013/Formula-1-RedBull"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="redbull"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#070B19] border border-slate-800 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-redbull"
+                src="Poster 2.jpg"
+                alt="Formula 1 RedBull — Graphic Design & Compositing"
+                class="w-full h-full object-contain bg-[#070B19] transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Formula 1 RedBull</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Graphic Design &amp; Compositing</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 08: Doctor Dashboard Screen -->
+          <a
+            href="https://www.behance.net/gallery/241973339/Doctor-Dashboard-Screen"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="doctordash"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#F8FAFC] border border-slate-200/80 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-doctordash"
+                src="Dashboard.jpg"
+                alt="Doctor Dashboard Screen — Dashboard UI/UX Design"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">Doctor Dashboard Screen</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">Dashboard UI/UX Design</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+          <!-- 09: ParkIt -->
+          <a
+            href="https://www.behance.net/gallery/241622867/ParkIt"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-project="parkit"
+            class="project-card group block cursor-pointer focus:outline-none"
+          >
+            <div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#0083E8] border border-sky-300/60 shadow-sm transition-all duration-300 group-hover:shadow-editorial">
+              <img
+                id="customImg-parkit"
+                src="ParkIT.jpg"
+                alt="ParkIt — UI/UX Design"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="pt-4 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 group-hover:text-[#0083E8] transition-colors">ParkIt</h3>
+                <p class="text-sm font-medium text-slate-500 mt-0.5">UI/UX Design</p>
+              </div>
+              <span class="w-9 h-9 rounded-full flex items-center justify-center text-[#0083E8] transition-transform duration-300 group-hover:translate-x-1.5">
+                <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. SECTION 6: CONTACT ME & FOOTER (#contact)                          -->
+    <!-- ===================================================================== -->
+    <footer id="contact" class="bg-white pt-20 lg:pt-28 pb-6 border-t border-slate-100 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-20 items-start pb-16 lg:pb-20">
+          
+          <!-- Left Column: Editorial Serif Heading + Contact Form (md:col-span-7) -->
+          <div class="md:col-span-7">
+            <h2 class="font-serif font-bold text-4xl sm:text-5xl lg:text-[3.35rem] leading-[1.1] tracking-tight text-[#111827]">
+              Contact <span class="text-[#0083E8]">Me</span>
+            </h2>
+            <p class="mt-3.5 text-sm sm:text-[15.5px] text-slate-700 leading-relaxed max-w-md">
+              Have a project in mind or just want to say hello? Feel free to drop a message.
+            </p>
+
+            <form id="contactForm" class="mt-8 space-y-4">
+              <!-- Row 1: Name & Phone no. -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactName" class="sr-only">Name</label>
+                  <input
+                    id="contactName"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Name"
+                    class="w-full px-4 py-3 rounded-lg bg-white border border-[#E2E8F0] text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#0083E8] focus:ring-2 focus:ring-[#0083E8]/15 transition-all"
+                  />
+                </div>
+                <div>
+                  <label for="contactPhone" class="sr-only">Phone no.</label>
+                  <input
+                    id="contactPhone"
+                    name="phone"
+                    type="tel"
+                    placeholder="Phone no."
+                    class="w-full px-4 py-3 rounded-lg bg-white border border-[#E2E8F0] text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#0083E8] focus:ring-2 focus:ring-[#0083E8]/15 transition-all"
+                  />
+                </div>
+              </div>
+
+              <!-- Row 2: Email Id -->
+              <div>
+                <label for="contactEmail" class="sr-only">Email Id</label>
+                <input
+                  id="contactEmail"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="Email Id"
+                  class="w-full px-4 py-3 rounded-lg bg-white border border-[#E2E8F0] text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#0083E8] focus:ring-2 focus:ring-[#0083E8]/15 transition-all"
+                />
+              </div>
+
+              <!-- Row 3: Message Textarea -->
+              <div>
+                <label for="contactMessage" class="sr-only">Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Message"
+                  class="w-full px-4 py-3 rounded-lg bg-white border border-[#E2E8F0] text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#0083E8] focus:ring-2 focus:ring-[#0083E8]/15 transition-all resize-y"
+                ></textarea>
+              </div>
+
+              <!-- Pill Submit Button -->
+              <div class="pt-2">
+                <button
+                  id="contactSubmitBtn"
+                  type="submit"
+                  class="inline-flex items-center justify-center px-9 py-3 rounded-full bg-[#0083E8] hover:bg-[#006BBF] disabled:opacity-60 text-white font-display font-semibold text-sm shadow-brand-sm transition-all cursor-pointer"
+                >
+                  Send Now
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column: Let's Work Together, Socials & Direct Contact (md:col-span-5) -->
+          <div class="md:col-span-5 md:pt-4">
+            <div class="mb-5 text-[#0083E8]">
+              <svg viewBox="0 0 64 64" class="w-14 h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M56 8L8 27.5L26.5 34.5L56 8Z" stroke="#0083E8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M56 8L37 56L26.5 34.5L56 8Z" stroke="#0083E8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <h3 class="font-serif font-bold text-2xl sm:text-[1.75rem] text-[#111827] leading-snug">
+              Let’s Work Together
+            </h3>
+
+            <p class="mt-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed max-w-sm">
+              I’m always open to discussing new projects, creative ideas, or opportunities to be part of your next big idea.
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-6">
+              <a href="https://www.linkedin.com/in/nakul-chhabra/" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-[5px] bg-[#0083E8] group-hover:bg-[#006BBF] text-white font-display font-extrabold text-[13px] flex items-center justify-center transition-colors">
+                  in
+                </span>
+                <span class="font-serif font-semibold text-sm text-[#0083E8] underline underline-offset-4 decoration-[#0083E8]/80 group-hover:text-[#006BBF]">
+                  LinkedIn
+                </span>
+              </a>
+
+              <a href="https://www.behance.net/nakulchhabra1" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-[5px] bg-[#0083E8] group-hover:bg-[#006BBF] text-white font-display font-extrabold text-[11px] tracking-tighter flex items-center justify-center transition-colors">
+                  Bē
+                </span>
+                <span class="font-serif font-semibold text-sm text-[#0083E8] underline underline-offset-4 decoration-[#0083E8]/80 group-hover:text-[#006BBF]">
+                  Behance
+                </span>
+              </a>
+            </div>
+
+            <hr class="my-6 border-[#E2E8F0] max-w-sm" />
+
+            <div class="space-y-3.5 text-sm sm:text-[15px] text-slate-800">
+              <a href="mailto:nakulchhabra18@gmail.com" class="flex items-center gap-3 hover:text-[#0083E8] transition-colors">
+                <i data-lucide="mail" class="w-5 h-5 text-[#0083E8] shrink-0 stroke-[1.8]"></i>
+                <span>nakulchhabra18@gmail.com</span>
+              </a>
+              <a href="tel:+918398930556" class="flex items-center gap-3 hover:text-[#0083E8] transition-colors">
+                <i data-lucide="phone" class="w-5 h-5 text-[#0083E8] shrink-0 stroke-[1.8]"></i>
+                <span>+91 83989 30556</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Footer Bar -->
+        <div class="pt-6 border-t border-[#E2E8F0] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-[13px] text-slate-700">
+          <p class="font-medium">© 2026 Nakul Chhabra</p>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 font-medium text-slate-700">
+            <a href="#about" class="hover:text-[#0083E8] transition-colors">About</a>
+            <span aria-hidden="true" class="text-slate-400">•</span>
+            <a href="#skills" class="hover:text-[#0083E8] transition-colors">Skills</a>
+            <span aria-hidden="true" class="text-slate-400">•</span>
+            <a href="#services" class="hover:text-[#0083E8] transition-colors">Services</a>
+            <span aria-hidden="true" class="text-slate-400">•</span>
+            <a href="#work" class="hover:text-[#0083E8] transition-colors">Works</a>
+          </nav>
+
+          <div class="hidden sm:block w-28" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </footer>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CASE STUDY QUICK-VIEW MODAL                                           -->
+  <!-- ===================================================================== -->
+  <div id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-slate-900/50 backdrop-blur-xs">
+    <div class="relative w-full max-w-xl rounded-3xl bg-white p-6 sm:p-8 shadow-2xl border border-slate-100">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalProjectCategory" class="inline-block px-3 py-1 rounded-full bg-[#F0F7FF] text-[#0083E8] text-xs font-semibold">
+            UI/UX Design
+          </span>
+          <h3 id="modalProjectTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-[#0F172A] mt-2">
+            ParkIt
+          </h3>
+        </div>
+        <button id="closeProjectModalBtn" type="button" aria-label="Close project details" class="p-2 rounded-full text-slate-500 hover:text-[#0F172A] hover:bg-slate-100 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <p id="modalProjectSummary" class="mt-4 text-sm sm:text-[15px] text-[#475569] leading-relaxed">
+        Project overview goes here.
+      </p>
+
+      <div class="mt-5">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Key Deliverables &amp; Outcomes</p>
+        <ul id="modalProjectHighlights" class="mt-2.5 space-y-2 text-xs sm:text-sm text-slate-700">
+        </ul>
+      </div>
+
+      <div class="mt-6 pt-5 border-t border-slate-100 grid grid-cols-2 gap-4 text-xs sm:text-sm">
+        <div>
+          <p class="text-slate-400 font-medium">Role &amp; Scope</p>
+          <p id="modalProjectRole" class="font-display font-bold text-[#0F172A] mt-0.5">Lead UI/UX Designer</p>
+        </div>
+        <div>
+          <p class="text-slate-400 font-medium">Tools Used</p>
+          <p id="modalProjectTools" class="font-display font-bold text-[#0F172A] mt-0.5">Figma, Prototyping</p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
+        <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#F0F7FF] hover:bg-[#E0F0FE] text-xs sm:text-sm font-semibold text-[#0083E8] cursor-pointer transition-colors">
+          <i data-lucide="image-plus" class="w-4 h-4"></i>
+          <span>Replace Project Thumbnail</span>
+          <input type="file" accept="image/*" id="modalThumbnailUpload" class="sr-only" />
+        </label>
+
+        <div class="flex items-center gap-2.5 ml-auto">
+          <button type="button" id="modalSecondaryClose" class="px-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-[#0083E8] hover:text-[#0083E8] transition-colors">
+            Close
+          </button>
+          <a href="#work" id="modalInquireBtn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#0083E8] hover:bg-[#006BBF] text-white text-xs sm:text-sm font-semibold shadow-brand-sm transition-colors">
+            <span>Done</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Non-blocking Toast Notification -->
+  <div id="toastNotification" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="flex items-center gap-3 bg-[#0F172A] text-white px-4 py-3 rounded-xl shadow-lg border border-slate-800 text-sm font-medium">
+      <span class="w-2 h-2 rounded-full bg-[#0083E8]"></span>
+      <span id="toastMessage">Message sent!</span>
+    </div>
+  </div>
+
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // Toast Helper
+    const toastEl = document.getElementById('toastNotification');
+    const toastMsgEl = document.getElementById('toastMessage');
+    let toastTimeout;
+
+    function showToast(message) {
+      if (!toastEl || !toastMsgEl) return;
+      toastMsgEl.textContent = message;
+      toastEl.classList.remove('translate-y-20', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toastEl.classList.add('translate-y-20', 'opacity-0');
+      }, 3600);
+    }
+
+    // Project Thumbnail Replacement Helper
+    function applyProjectThumbnail(targetId, file) {
+      if (!file || !file.type.startsWith('image/')) {
+        showToast('Please upload a valid image file.');
+        return;
+      }
+      const imgEl = document.getElementById(`customImg-${targetId}`);
+      if (!imgEl) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        imgEl.src = e.target.result;
+        imgEl.classList.remove('hidden');
+        showToast('Project mockup thumbnail updated!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Interactive Case Study Modal for Latest Works
+    const projectDetails = {
+      parkit: {
+        title: 'ParkIt',
+        category: 'UI/UX Design',
+        summary: 'An end-to-end smart urban parking mobile application designed to eliminate commuter frustration through real-time spot discovery, transparent hourly pricing, and a 3-tap reservation flow.',
+        highlights: [
+          'Interactive map pins displaying real-time bay availability and distance',
+          'Streamlined onboarding and quick-reserve checkout reducing booking steps by 45%',
+          'High-contrast outdoor legibility tailored for on-the-go drivers'
+        ],
+        role: 'UI/UX Research, Wireframing & Prototyping',
+        tools: 'Figma, Adobe Illustrator'
+      },
+      medconnect: {
+        title: 'MedConnect',
+        category: 'Mobile App Design',
+        summary: 'A patient-first healthcare companion app streamlining doctor discovery, specialist filtering, digital prescriptions, and lab report tracking with calm visual hierarchy.',
+        highlights: [
+          '2×2 quick-action dashboard for instant appointment booking and report access',
+          'Categorized specialist directory with simplified search and availability cues',
+          'Accessible typography and soothing #0083E8 medical trust palette'
+        ],
+        role: 'Mobile Product Designer & Design System',
+        tools: 'Figma, Prototyping'
+      },
+      dashboard: {
+        title: 'Consultant Dashboard',
+        category: 'Dashboard Design',
+        summary: 'A clean, data-rich B2B analytics workspace tailored for consulting teams to track active engagements, client retainers, logged billable hours, and utilization in real time.',
+        highlights: [
+          'At-a-glance KPI cards tracking 12 active projects, 320h logged, and 85% utilization',
+          'Smooth area trajectory chart paired with service-allocation donut breakdown',
+          'Modular left-sidebar navigation designed for rapid multi-client switching'
+        ],
+        role: 'Product & Data Visualization Designer',
+        tools: 'Figma, Component Architecture'
+      },
+      visionpoint: {
+        title: 'Vision Point',
+        category: 'Brand Identity',
+        summary: 'Complete visual identity system for Vision Point Creative Studio, built around a bold geometric "V" monogram, vibrant #0083E8 palette, and cohesive print stationery.',
+        highlights: [
+          'Geometric V-monogram engineered for crisp scalability from lapel pins to signage',
+          'Coordinated stationery suite including royal-blue folders, envelopes, and letterheads',
+          'Modern grid-driven typography rules for digital and print brand consistency'
+        ],
+        role: 'Brand Strategy & Visual Identity Designer',
+        tools: 'Adobe Illustrator, InDesign, Photoshop'
+      }
+    };
+
+    const projectModal = document.getElementById('projectModal');
+    const closeProjectModalBtn = document.getElementById('closeProjectModalBtn');
+    const modalSecondaryClose = document.getElementById('modalSecondaryClose');
+    const modalInquireBtn = document.getElementById('modalInquireBtn');
+    const modalThumbnailUpload = document.getElementById('modalThumbnailUpload');
+    let activeProjectKey = null;
+
+    function openProjectModal(key) {
+      const data = projectDetails[key];
+      if (!data || !projectModal) return;
+      activeProjectKey = key;
+      document.getElementById('modalProjectTitle').textContent = data.title;
+      document.getElementById('modalProjectCategory').textContent = data.category;
+      document.getElementById('modalProjectSummary').textContent = data.summary;
+      document.getElementById('modalProjectRole').textContent = data.role;
+      document.getElementById('modalProjectTools').textContent = data.tools;
+
+      const highlightsEl = document.getElementById('modalProjectHighlights');
+      highlightsEl.innerHTML = data.highlights
+        .map(item => `<li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#0083E8] shrink-0"></span><span>${item}</span></li>`)
+        .join('');
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      if (!projectModal) return;
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      activeProjectKey = null;
+    }
+
+    if (modalThumbnailUpload) {
+      modalThumbnailUpload.addEventListener('change', (event) => {
+        const file = event.target.files && event.target.files[0];
+        if (file && activeProjectKey) {
+          applyProjectThumbnail(activeProjectKey, file);
+          event.target.value = '';
+        }
+      });
+    }
+
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('click', () => openProjectModal(card.dataset.project));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openProjectModal(card.dataset.project);
+        }
+      });
+    });
+
+    if (closeProjectModalBtn) closeProjectModalBtn.addEventListener('click', closeProjectModal);
+    if (modalSecondaryClose) modalSecondaryClose.addEventListener('click', closeProjectModal);
+    if (modalInquireBtn) modalInquireBtn.addEventListener('click', closeProjectModal);
+    if (projectModal) {
+      projectModal.addEventListener('click', (e) => {
+        if (e.target === projectModal) closeProjectModal();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && projectModal && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    
+
+  </script>
+</body>
+</html>
